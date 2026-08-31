@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurants details</title>
+</head>
+<body>
+    <%- include('./navbar')  %>
+    <h1>Resturaunt Details</h1>
+    <h2><%= resturaunts.name %></h2>
+    <p><%= resturaunts.address %></p>
+    <p><%= resturaunts.phone %></p>
+    <p><%= resturaunts.isOpen ? 'Open' : 'Closed' %></p>
+
+
+    <% resturaunts.menu.forEach((item) => { %>
+        <h4><%= item.name %></h4>
+        <p><%= item.rating %></p>
+        <p><%= item.price %></p>
+    <% }) %>
+
+</body>
+</html>
